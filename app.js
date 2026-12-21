@@ -10,7 +10,7 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-// Bilder, Anleitung und Gewicht einer Variante (Maschine oder Freihantel).
+// Bilder, Anleitung und Gewicht einer Variante (Maschine, Alternative oder Freihantel).
 function variant(v) {
   const pics = el("div", { className: "pics" }, ...[["start", "Start"], ["peak", "Ende"]].map(([file, label]) =>
     el("figure", {},
@@ -28,8 +28,9 @@ function variant(v) {
 }
 
 function card(ex) {
-  const panels = [variant(ex), variant(ex.free)];
-  const choices = ["Maschine / Kabel", "Freihantel"].map((label, i) => {
+  // Index 1 bleibt Freihantel, damit eine gespeicherte Auswahl gültig bleibt.
+  const panels = [variant(ex), variant(ex.free), variant(ex.alt)];
+  const choices = ["Standard", "Freihantel", "Alternative"].map((label, i) => {
     const b = el("button", { type: "button", textContent: label });
     b.addEventListener("click", () => choose(i));
     return b;
@@ -39,7 +40,7 @@ function card(ex) {
     choices.forEach((b, i) => (b.ariaPressed = i === index));
     store.set(ex.id + ":variant", index);
   }
-  choose(store.get(ex.id + ":variant") === "1" ? 1 : 0);
+  choose(Number(store.get(ex.id + ":variant")) || 0);
 
   const facts = el("dl", {}, ...[["Sätze × Wdh.", ex.sets], ["RPE", ex.rpe], ["Pause", ex.rest]].map(([k, v]) =>
     el("div", {}, el("dt", { textContent: k }), el("dd", { textContent: v }))));
@@ -63,7 +64,7 @@ function card(ex) {
   return el("article", {},
     el("h2", { textContent: ex.name }),
     facts,
-    el("div", { className: "switch" }, ...choices),
+    el("div", { className: "switch" }, choices[0], choices[2], choices[1]),
     ...panels,
     el("div", { className: "log" }, "Sätze:", ...dots),
     ...(ex.links.length ? [sources] : []));
