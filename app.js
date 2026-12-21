@@ -1,7 +1,7 @@
 // Gewichte und Sätze bleiben nur in diesem Browser (localStorage).
 const store = {
   get(k) { try { return localStorage.getItem("ppl:" + k); } catch { return null; } },
-  set(k, v) { try { localStorage.setItem("ppl:" + k, v); } catch {} }
+  set(k, v) { try { localStorage.setItem("ppl:" + k, v); return true; } catch { return false; } }
 };
 
 function el(tag, props = {}, ...children) {
@@ -17,14 +17,18 @@ function variant(v) {
       el("img", { src: `img/${file}.webp`, alt: `${v.name} – ${label}`, loading: "lazy" }),
       el("figcaption", { textContent: label }))));
 
-  const weight = el("input", { type: "number", inputMode: "decimal", min: 0, step: 0.5, value: store.get(v.id + ":kg") ?? "" });
-  weight.addEventListener("input", () => store.set(v.id + ":kg", weight.value));
+  // Textfeld statt type="number": so bleibt "22,5" erhalten.
+  const weight = el("input", { type: "text", inputMode: "decimal", maxLength: 7, value: store.get(v.id + ":kg") ?? "" });
+  const saved = el("span", { className: "saved" });
+  weight.addEventListener("input", () => {
+    saved.textContent = store.set(v.id + ":kg", weight.value) ? "✓ gespeichert" : "nicht gespeichert (Browser blockiert)";
+  });
 
   return el("div", {},
     el("h3", { textContent: v.name }),
     pics,
     el("p", { textContent: v.how }),
-    el("label", {}, weight, " kg"));
+    el("label", {}, weight, " kg"), " ", saved);
 }
 
 function card(ex) {
