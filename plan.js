@@ -53,9 +53,9 @@ const PLAN = [
           "how": "Bank auf 30–45°. Hanteln kontrolliert zur oberen Brust senken und hochdrücken."
         },
         "alt": {
-          "id": "assisted-dips",
-          "name": "Dips an der Dip-Maschine (assistiert)",
-          "how": "Leicht nach vorn lehnen, beugen und hochdrücken. Trifft eher die untere Brust als Schrägbankdrücken."
+          "id": "incline-bench-press",
+          "name": "Schrägbankdrücken mit Langhantel",
+          "how": "Bank auf 30–45°. Stange zur oberen Brust senken, dann hochdrücken. Am besten mit Sicherungen oder Partner."
         }
       },
       {
