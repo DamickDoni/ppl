@@ -323,13 +323,13 @@ const PLAN = [
         }
       },
       {
-        "id": "cable-crunch",
-        "name": "Cable Crunch",
+        "id": "machine-seated-crunch",
+        "name": "Bauchmaschine (Crunch)",
         "sets": "3 × 10–15",
         "maxSets": 3,
         "rpe": "8",
         "rest": "60–90 Sek.",
-        "how": "Kniend, Seil an der Stirn. Wirbelsäule einrollen, Hüfte bleibt still.",
+        "how": "Sitz und Polster passend einstellen. Oberkörper mit den Bauchmuskeln einrollen, kurz halten, langsam zurück.",
         "links": [
           "https://www.instagram.com/reel/DGJOEN5NYGI/?hl=de",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
