@@ -23,9 +23,19 @@ const PLAN = [
           "how": "Flach auf der Bank, Füße fest am Boden. Hanteln neben die Brust senken, dann hochdrücken."
         },
         "alt": {
-          "id": "cable-chest-press",
-          "name": "Brustpresse am Kabelzug",
-          "how": "Schrittstellung, Griffe auf Brusthöhe nach vorn drücken und kontrolliert zurückführen."
+          "id": "hammer-chest-press",
+          "name": "Brustpresse mit Scheiben (Hammer Strength, sitzend oder liegend)",
+          "photos": [
+            [
+              "hammer-chest-press-seated",
+              "Sitzend"
+            ],
+            [
+              "hammer-chest-press-flat",
+              "Liegend"
+            ]
+          ],
+          "how": "Scheiben auf beiden Seiten gleich laden. Schulterblätter ans Polster, Griffe hochdrücken bzw. nach vorn drücken und langsam zurückführen."
         }
       },
       {

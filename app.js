@@ -12,9 +12,9 @@ function el(tag, props = {}, ...children) {
 
 // Bilder, Anleitung und Gewicht einer Variante (Maschine, Alternative oder Freihantel).
 function variant(v) {
-  const pics = el("div", { className: "pics" }, ...[["start", "Start"], ["peak", "Ende"]].map(([file, label]) =>
+  const pics = el("div", { className: "pics" }, ...(v.photos ?? [[`${v.id}-start`, "Start"], [`${v.id}-peak`, "Ende"]]).map(([file, label]) =>
     el("figure", {},
-      el("img", { src: `img/${v.id}-${file}.webp`, alt: `${v.name} – ${label}`, loading: "lazy" }),
+      el("img", { src: `img/${file}.webp`, alt: `${v.name} – ${label}`, loading: "lazy" }),
       el("figcaption", { textContent: label }))));
 
   const weight = el("input", { type: "number", inputMode: "decimal", min: 0, step: 0.5, value: store.get(v.id + ":kg") ?? "" });

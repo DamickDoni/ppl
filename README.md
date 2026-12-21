@@ -7,3 +7,5 @@ Sätze × Wiederholungen, RPE und Pause. Gewichte und abgehakte Sätze werden nu
 Lokal ansehen: `index.html` öffnen.
 
 Exercise data by [RepDB](https://repdb.co) (Bilder unter der RepDB Free Tier License).
+
+Fotos der Hammer-Strength-Maschinen: Herstellerbilder, nicht Teil der RepDB-Lizenz.
