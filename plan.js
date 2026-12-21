@@ -16,7 +16,12 @@ const PLAN = [
           "https://workoutgen.app/de/programs/push-pull-legs/",
           "https://de.myprotein.com/thezone/training/push-pull-legs-trainingsplan-maximaler-muskelaufbau/",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "db-bench-press",
+          "name": "Kurzhantel-Bankdrücken",
+          "how": "Flach auf der Bank, Füße fest am Boden. Hanteln neben die Brust senken, dann hochdrücken."
+        }
       },
       {
         "id": "smith-machine-incline-bench-press",
@@ -26,7 +31,12 @@ const PLAN = [
         "rpe": "7–8",
         "rest": "2–3 Min.",
         "how": "Bank auf 30–45° stellen. Stange kontrolliert zur oberen Brust senken, dann hochdrücken.",
-        "links": []
+        "links": [],
+        "free": {
+          "id": "incline-db-press",
+          "name": "Kurzhantel-Schrägbankdrücken",
+          "how": "Bank auf 30–45°. Hanteln kontrolliert zur oberen Brust senken und hochdrücken."
+        }
       },
       {
         "id": "machine-shoulder-press",
@@ -38,7 +48,12 @@ const PLAN = [
         "how": "Griffe auf Schulterhöhe, Rumpf anspannen. Nach oben drücken, kontrolliert bis Schulterhöhe senken.",
         "links": [
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split"
-        ]
+        ],
+        "free": {
+          "id": "seated-db-press",
+          "name": "Kurzhantel-Schulterdrücken sitzend",
+          "how": "Lehne fast senkrecht. Hanteln von Schulterhöhe nach oben drücken, ohne ins Hohlkreuz zu gehen."
+        }
       },
       {
         "id": "pec-deck",
@@ -50,7 +65,12 @@ const PLAN = [
         "how": "Ellbogen leicht gebeugt. Griffe vor der Brust zusammenführen, kurz halten, langsam öffnen.",
         "links": [
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "db-fly",
+          "name": "Fliegende mit Kurzhanteln",
+          "how": "Flach auf der Bank, Ellbogen leicht gebeugt. Arme weit öffnen, bis die Brust dehnt, dann im Bogen schließen."
+        }
       },
       {
         "id": "cable-lateral-raise",
@@ -63,7 +83,12 @@ const PLAN = [
         "links": [
           "https://workoutgen.app/de/programs/push-pull-legs/",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "lateral-raise",
+          "name": "Seitheben mit Kurzhanteln",
+          "how": "Beide Arme seitlich bis Schulterhöhe heben, ohne Schwung. Langsam senken."
+        }
       },
       {
         "id": "tricep-pushdown",
@@ -77,7 +102,12 @@ const PLAN = [
           "https://www.instagram.com/reel/DGJOEN5NYGI/?hl=de",
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "seated-dumbbell-tricep-extension",
+          "name": "Trizepsdrücken über Kopf (Kurzhantel)",
+          "how": "Sitzend die Hantel mit beiden Händen hinter den Kopf senken, Ellbogen nach oben, dann strecken."
+        }
       }
     ]
   },
@@ -97,7 +127,12 @@ const PLAN = [
           "https://www.youtube.com/watch?v=rGCt2pCLzRo",
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "pull-up",
+          "name": "Klimmzüge (Körpergewicht)",
+          "how": "Aus dem Hang hochziehen, bis das Kinn über der Stange ist. Zu schwer: Klimmzugmaschine oder Band nutzen."
+        }
       },
       {
         "id": "seated-cable-row",
@@ -111,7 +146,12 @@ const PLAN = [
           "https://workoutgen.app/de/programs/push-pull-legs/",
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "bent-over-db-row",
+          "name": "Vorgebeugtes Kurzhantelrudern",
+          "how": "Hüfte beugen, Rücken gerade. Hanteln zur Hüfte ziehen, langsam senken."
+        }
       },
       {
         "id": "chest-supported-machine-row",
@@ -124,7 +164,12 @@ const PLAN = [
         "links": [
           "https://www.youtube.com/watch?v=rGCt2pCLzRo",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "chest-supported-db-row",
+          "name": "Brustgestütztes Kurzhantelrudern",
+          "how": "Bäuchlings auf die Schrägbank. Ellbogen nach hinten außen ziehen."
+        }
       },
       {
         "id": "machine-reverse-fly",
@@ -137,7 +182,12 @@ const PLAN = [
         "links": [
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "dumbbell-reverse-fly",
+          "name": "Vorgebeugtes Seitheben (Reverse Fly)",
+          "how": "Oberkörper weit vorbeugen. Arme fast gestreckt zur Seite heben, leichtes Gewicht."
+        }
       },
       {
         "id": "cable-curl",
@@ -150,7 +200,12 @@ const PLAN = [
         "links": [
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "ez-bar-curl",
+          "name": "SZ-Stangen-Curls",
+          "how": "Ellbogen am Körper. Stange ohne Schwung zu den Schultern curlen."
+        }
       },
       {
         "id": "cable-hammer-curl",
@@ -160,7 +215,12 @@ const PLAN = [
         "rpe": "8–9",
         "rest": "60–90 Sek.",
         "how": "Seil mit neutralem Griff (Daumen oben) hochziehen, Ellbogen bleiben am Körper.",
-        "links": []
+        "links": [],
+        "free": {
+          "id": "hammer-curl",
+          "name": "Hammercurls mit Kurzhanteln",
+          "how": "Daumen zeigen nach oben. Hanteln hochcurlen, Ellbogen bleiben am Körper."
+        }
       }
     ]
   },
@@ -179,7 +239,12 @@ const PLAN = [
         "links": [
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "squat",
+          "name": "Kniebeuge mit Langhantel",
+          "how": "Stange auf dem oberen Rücken. Tief beugen, Rücken gerade, Knie in Richtung der Zehen."
+        }
       },
       {
         "id": "seated-leg-curl",
@@ -193,7 +258,12 @@ const PLAN = [
           "https://www.mcfit.com/fitness-blog/articles/training/push-pull-beine-trainingsplan",
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "dumbbell-romanian-deadlift",
+          "name": "Rumänisches Kreuzheben (Kurzhanteln)",
+          "how": "Knie leicht gebeugt, Hüfte nach hinten schieben, Rücken gerade, dann aufrichten. Trainiert ebenfalls die Beinrückseite."
+        }
       },
       {
         "id": "hack-squat",
@@ -206,7 +276,12 @@ const PLAN = [
         "links": [
           "https://www.mcfit.com/fitness-blog/articles/training/push-pull-beine-trainingsplan",
           "https://www.youtube.com/watch?v=VdlTFZj_kIg&t=327"
-        ]
+        ],
+        "free": {
+          "id": "front-squat",
+          "name": "Frontkniebeuge mit Langhantel",
+          "how": "Stange vorne auf den Schultern, Ellbogen hoch, aufrecht tief beugen."
+        }
       },
       {
         "id": "leg-extension",
@@ -220,7 +295,12 @@ const PLAN = [
           "https://www.mcfit.com/fitness-blog/articles/training/push-pull-beine-trainingsplan",
           "https://www.youtube.com/watch?v=-78zimSRPaE&t=384",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "reverse-nordic-curl",
+          "name": "Reverse Nordic Curl (Körpergewicht)",
+          "how": "Kniend den Körper gestreckt nach hinten neigen, so weit du es kontrollierst, dann zurück."
+        }
       },
       {
         "id": "machine-calf-raise",
@@ -235,7 +315,12 @@ const PLAN = [
           "https://www.youtube.com/watch?v=-78zimSRPaE&t=384",
           "https://www.bodybuilding-depot.de/magazin/push-pull-legs-trainingsplan-split",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "dumbbell-calf-raise",
+          "name": "Wadenheben mit Kurzhanteln",
+          "how": "Fußballen auf eine Stufe. Fersen tief senken, dann hoch auf die Zehen."
+        }
       },
       {
         "id": "cable-crunch",
@@ -248,7 +333,12 @@ const PLAN = [
         "links": [
           "https://www.instagram.com/reel/DGJOEN5NYGI/?hl=de",
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ]
+        ],
+        "free": {
+          "id": "decline-crunch",
+          "name": "Crunch auf der Negativbank",
+          "how": "Oberkörper einrollen. Für mehr Widerstand eine Hantelscheibe vor die Brust halten."
+        }
       }
     ]
   }

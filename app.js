@@ -10,17 +10,39 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-function card(ex) {
+// Bilder, Anleitung und Gewicht einer Variante (Maschine oder Freihantel).
+function variant(v) {
   const pics = el("div", { className: "pics" }, ...[["start", "Start"], ["peak", "Ende"]].map(([file, label]) =>
     el("figure", {},
-      el("img", { src: `img/${ex.id}-${file}.webp`, alt: `${ex.name} – ${label}`, loading: "lazy" }),
+      el("img", { src: `img/${v.id}-${file}.webp`, alt: `${v.name} – ${label}`, loading: "lazy" }),
       el("figcaption", { textContent: label }))));
+
+  const weight = el("input", { type: "number", inputMode: "decimal", min: 0, step: 0.5, value: store.get(v.id + ":kg") ?? "" });
+  weight.addEventListener("input", () => store.set(v.id + ":kg", weight.value));
+
+  return el("div", {},
+    el("h3", { textContent: v.name }),
+    pics,
+    el("p", { textContent: v.how }),
+    el("label", {}, weight, " kg"));
+}
+
+function card(ex) {
+  const panels = [variant(ex), variant(ex.free)];
+  const choices = ["Maschine / Kabel", "Freihantel"].map((label, i) => {
+    const b = el("button", { type: "button", textContent: label });
+    b.addEventListener("click", () => choose(i));
+    return b;
+  });
+  function choose(index) {
+    panels.forEach((p, i) => (p.hidden = i !== index));
+    choices.forEach((b, i) => (b.ariaPressed = i === index));
+    store.set(ex.id + ":variant", index);
+  }
+  choose(store.get(ex.id + ":variant") === "1" ? 1 : 0);
 
   const facts = el("dl", {}, ...[["Sätze × Wdh.", ex.sets], ["RPE", ex.rpe], ["Pause", ex.rest]].map(([k, v]) =>
     el("div", {}, el("dt", { textContent: k }), el("dd", { textContent: v }))));
-
-  const weight = el("input", { type: "number", inputMode: "decimal", min: 0, step: 0.5, value: store.get(ex.id + ":kg") ?? "" });
-  weight.addEventListener("input", () => store.set(ex.id + ":kg", weight.value));
 
   const dots = Array.from({ length: ex.maxSets }, (_, i) => {
     const b = el("button", { type: "button", className: "set", textContent: i + 1, ariaLabel: `Satz ${i + 1} erledigt` });
@@ -40,9 +62,10 @@ function card(ex) {
 
   return el("article", {},
     el("h2", { textContent: ex.name }),
-    pics, facts,
-    el("p", { textContent: ex.how }),
-    el("div", { className: "log" }, el("label", {}, weight, " kg"), ...dots),
+    facts,
+    el("div", { className: "switch" }, ...choices),
+    ...panels,
+    el("div", { className: "log" }, "Sätze:", ...dots),
     ...(ex.links.length ? [sources] : []));
 }
 
