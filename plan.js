@@ -335,9 +335,9 @@ const PLAN = [
           "https://www.youtube.com/shorts/PSy7gzQ9MLc"
         ],
         "free": {
-          "id": "dumbbell-romanian-deadlift",
-          "name": "Rumänisches Kreuzheben (Kurzhanteln)",
-          "how": "Knie leicht gebeugt, Hüfte nach hinten schieben, Rücken gerade, dann aufrichten. Trainiert ebenfalls die Beinrückseite."
+          "id": "ball-leg-curl",
+          "name": "Beinbeugen mit Gymnastikball",
+          "how": "Rückenlage, Fersen auf dem Ball. Hüfte heben und den Ball zum Gesäß rollen."
         },
         "alt": {
           "id": "leg-curl",
@@ -369,37 +369,33 @@ const PLAN = [
         }
       },
       {
-        "id": "leg-extension",
-        "name": "Beinstrecker (Maschine)",
-        "sets": "3 × 12–15",
+        "id": "smith-machine-rdl",
+        "name": "Kreuzheben (Multipresse)",
+        "sets": "3 × 8–10",
         "maxSets": 3,
-        "rpe": "8–9",
-        "rest": "90 Sek.",
-        "how": "Knie auf Höhe der Drehachse. Beine strecken, oben kurz halten.",
-        "links": [
-          "https://www.mcfit.com/fitness-blog/articles/training/push-pull-beine-trainingsplan",
-          "https://www.youtube.com/watch?v=-78zimSRPaE&t=384",
-          "https://www.youtube.com/shorts/PSy7gzQ9MLc"
-        ],
-        "free": {
-          "id": "reverse-nordic-curl",
-          "name": "Reverse Nordic Curl (Körpergewicht)",
-          "how": "Kniend den Körper gestreckt nach hinten neigen, so weit du es kontrollierst, dann zurück."
-        },
+        "rpe": "7–8",
+        "rest": "2–3 Min.",
+        "how": "Stange nah am Körper, Knie leicht gebeugt. Hüfte nach hinten schieben, Rücken gerade, dann aufrichten.",
+        "links": [],
         "alt": {
-          "id": "single-leg-extension",
-          "name": "Beinstrecker einbeinig",
-          "how": "Jedes Bein einzeln strecken, oben kurz halten."
+          "id": "machine-back-extension",
+          "name": "Rückenstrecker-Maschine",
+          "how": "Polster am oberen Rücken, kontrolliert strecken, nicht überstrecken."
+        },
+        "free": {
+          "id": "deadlift",
+          "name": "Kreuzheben mit Langhantel",
+          "how": "Stange über dem Mittelfuß, Rücken gerade. Aus den Beinen drücken und die Hüfte strecken."
         }
       },
       {
-        "id": "plate-loaded-glute-drive",
-        "name": "Po: Hip Thrust (Maschine)",
-        "sets": "3 × 8–12",
+        "id": "hip-abduction",
+        "name": "Po: Abduktoren-Maschine",
+        "sets": "3 × 12–15",
         "maxSets": 3,
-        "rpe": "8",
-        "rest": "90–120 Sek.",
-        "how": "Polster über die Hüfte, Füße schulterbreit. Hüfte hochdrücken, oben den Po 1 Sek. anspannen.",
+        "rpe": "8–9",
+        "rest": "60–90 Sek.",
+        "how": "Aufrecht sitzen, Knie gegen die Polster nach außen drücken, kurz halten, langsam zurück.",
         "links": [],
         "alt": {
           "id": "cable-kickback",
@@ -407,9 +403,9 @@ const PLAN = [
           "how": "Manschette ans Fußgelenk, Bein nach hinten führen, ohne ins Hohlkreuz zu gehen. Beide Seiten."
         },
         "free": {
-          "id": "hip-thrust",
-          "name": "Hip Thrust mit Langhantel",
-          "how": "Schultern auf der Bank, Stange über der Hüfte. Hochdrücken, bis der Körper eine Linie bildet."
+          "id": "side-lying-hip-abduction",
+          "name": "Seitliches Beinheben (Körpergewicht)",
+          "how": "Auf der Seite liegen, oberes Bein gestreckt anheben und langsam senken. Beide Seiten."
         }
       },
       {
